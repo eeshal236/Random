@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<p id="demo"></p>
+
+<script>
+var num = Math.floor(Math.random() * 10) + 1;
+
+
+document.write(num);
+</script>
+
+</body>
+</html>
